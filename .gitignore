@@ -1,0 +1,48 @@
+# Secrets & Credentials (NEVER COMMIT)
+.env
+*.env
+!.env.example
+service_account.json
+*fifth-year-bot*.json
+*.pem
+*.key
+
+# Local Runtime & Caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+logs/
+_build_archive/
+.agent/
+
+# Clinical & Patient Data / Large Media (NEVER COMMIT)
+cbct.zip
+patient-mg.json
+cast/
+cbct/
+htmls/
+motion/
+pictures/
+ta7alel/
+treatment plan/
+vids/
+xray/
+*.DNG
+*.dng
+*.MOV
+*.mov
+*.HEIC
+*.heic
+*.JPG
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.zip
+
+# Unrelated Workspace Docs
+ECOSYSTEM_MASTERPLAN.md
+JAWAB_CCC_MOTHER_BRAND_PLAYBOOK.md
+SKILL_STACK_MANIFEST.md

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: fifth-year-ccc-bot
+    runtime: docker
+    dockerfilePath: ./telegram_bot/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: AI_MODEL
+        value: gemini-2.5-flash
+      - key: KARIM_TELEGRAM_ID
+        sync: false
+      - key: HUSSEIN_TELEGRAM_ID
+        sync: false
+      - key: GOOGLE_SERVICE_ACCOUNT_JSON
+        sync: false

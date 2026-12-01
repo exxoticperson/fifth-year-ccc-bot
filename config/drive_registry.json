@@ -1,0 +1,72 @@
+{
+  "root_folder_id": "1RUMecvytH9ugWPn9OsFcIVoOvdE2jZZe",
+  "spreadsheets": {
+    "dashboard": {
+      "id": "1oHDi3bq23LEQ_L8rx9xhyVR-OGbyOe841lf1C9trJVQ",
+      "tabs": [
+        "Dashboard",
+        "Academic Events"
+      ]
+    },
+    "ccc_tracker": {
+      "id": "1-cKwAkVnmQLK1yqrhWqDwn8yWbQtG6wGB_amn1u_KA0",
+      "tabs": [
+        "Case Overview",
+        "Treatment Log",
+        "Treatment Plan",
+        "Appointment History",
+        "_System_Index"
+      ]
+    },
+    "karim_tracker": {
+      "id": "1QdHzXAQAv6ycKOP4BR7EggM445ZPsqmR_XOtJJtB5ec",
+      "tabs": [
+        "Requirements",
+        "Subject Progress"
+      ]
+    },
+    "hussein_tracker": {
+      "id": "1FZR90q6iwQRD_41pJwwp-4GlUn3aWIiR_iZmZMvJHo4",
+      "tabs": [
+        "Requirements",
+        "Subject Progress"
+      ]
+    }
+  },
+  "destinations": {
+    "ccc_preop": "1J2HMKlHJoNjYC8OJDMRiQQKdLQK8LZDJ",
+    "ccc_sessions": "1XmMT-fGkg-BeHxLuVXREy3AMQkipwSbR",
+    "ccc_cbct": "1SsBEr39MxSZ4ua9koHN5_9QA6ZQx9Pzd",
+    "karim_portfolio": {
+      "quizzes_exams": "1zo440ZvDfWFX5Z4Sz1omIQTlQDIDl7Dz",
+      "marks_grades": "1rvDPkdcmadQVBMqWSZxsu96UPB8jDATD",
+      "presentations": "1rsJ-R842GOS3Qdl-noRJg2taZpygvgDl",
+      "certificates_other": "11IFNsS4vA_so4cJxOGBCL9vFOsK0gP-X"
+    },
+    "hussein_portfolio": {
+      "quizzes_exams": "1ktQbMnEKV5Ym3gSzQVvEboOukCQdOE4k",
+      "marks_grades": "1NysXji_wHdgddZLoaybiurq3wusM2MIk",
+      "presentations": "121GQaZZcz_BswmhJYihvpZijv97wKlqT",
+      "certificates_other": "1lFqE7YdspDA9cHaGRfmmtPb4R30qr7A-"
+    },
+    "extras": {
+      "to_be_sorted": "1VwwvBOuQt_Z4W2Y9B0IyTAIvBDbpdXTV",
+      "quizzes_announcements": "1xY8jmsfgNgruq4TEbIDaX7Vr5zHnTtzy",
+      "schedules_dates": "1YUVH6l1g14FZgKIvc3x5ZYoJYTZmwjQ7",
+      "general_info": "1c0rp5iA5VbYGq-qqol-x3AGaUC2Ud24w"
+    }
+  },
+  "allowed_subjects": [
+    "Restorative",
+    "Endodontics",
+    "Fixed Prosthodontics",
+    "Removable Prosthodontics",
+    "Periodontology",
+    "Maxillofacial",
+    "Oral Medicine"
+  ],
+  "allowed_students": [
+    "Karim",
+    "Hussein"
+  ]
+}
